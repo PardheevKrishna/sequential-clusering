@@ -1,0 +1,67 @@
+# Git ignore file for sequential clustering project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Data files
+data/raw/*.json
+data/processed/*.npz
+data/processed/*.json
+data/exports/*.xlsx
+
+# Logs
+logs/*.log
+*.log
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Model cache
+.cache/
+*.model
+*.bin
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
